@@ -1,5 +1,4 @@
-# Firebase Studio
+# Project Store
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+High-quality tools and resources to accelerate your projects.
+Premium digital tools, resources, and assets for modern creators and developers.
